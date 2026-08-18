@@ -1,0 +1,1858 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjcyMDAwNDQ5OTA5NzM3NDU0NSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzAxZmY1ODgxZWFiYmMyZDdfZWJzX3N1YmplY3Rfdm9jYS5odG1sLTk5In0sImV4cCI6MTc4NzAyNjQyMiwiaWF0IjoxNzg3MDIyODIyLCJhbGciOiJSUzI1NiJ9.L4GvrpyI9TuZXiezEgq8Ao8KudY8swKARoBM2XrOdmm3-lKVlLUX8jXLTlsQHCz2isM2WC8tVKyEhN0hQ78gz4gl45Iwh5hwZjXclTjGcAIwDpUgQJhXf65slVCOzFYgejHb93gygzBDtJu9IEl-CLAzElrAOB_2bga4TC1QtTgWS2gXRZHYtBPyhlJ02_7AXhezDVH_fTkCc4HpxzF7dxZuQ8Hd0Hb6gfB2CiB7R-aZvt8aSKQYm8tTJVkSMgA6sujfyBE0RP6FGfbya7oZS3ZsI4PPppxqWu3ZHCGlQnD9OH43H_AxMe9gF4BSds6fLH5d8ZWd4dW6mrSkDFkEuA","c_01ff5881eabbc2d7_ebs_subject_voca.html-99")</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.m?x=a.m:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({u:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){var c=K(a,b,d.D);if(J[c]!=null)return J[c];d.v&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield I(a,d.j,({u:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.C||""}return J[c]=e})};const M={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",A:"application/vnd.ms-fontobject",I:"image/png",G:"image/jpeg",F:"image/jpeg",B:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){var b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{J:b}){return b?a.replace(ja,d=>{for(;;){let [c,,e]=ia.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;var c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){var d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.o?(...k)=>{try{f(b.o(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){var d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.j,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function ua(a,b){return t(function*(){var d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){var d=b.l!=null?b.l:b.L?null:yield ua(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield wa(a,b);e=yield B(e);var f=document.createElement("canvas"),g=f.getContext("2d"),k=b.H||window.devicePixelRatio||1,m=b.i||d,q=b.h||c;f.width=m*k;f.height=q*k;!b.K&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{i:a.offsetWidth,h:a.offsetHeight})}catch(d){var b=a.offsetHeight;let c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){var b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.j=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.i="";var l=0,t=null,r=null,q=[],F=new TextEncoder,G=new TextDecoder;
+c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*16|0;return(f===
+"x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;(g=t)==null||g.postMessage(a)}};
+Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>수능특강 주제·소재편 VOCA</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif; }
+        /* 보라색 테마 체크박스 */
+        input[type="checkbox"] { accent-color: #7c3aed; }
+        /* 부드러운 스크롤바 */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f5f3ff; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #c4b5fd; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #8b5cf6; }
+        
+        /* 모달 애니메이션 */
+        .modal-enter { animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+        @keyframes slideUp {
+            from { transform: translateY(100%); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.left-3{left:0.75rem}.top-1\/2{top:50%}.bottom-0{bottom:0px}.left-0{left:0px}.right-0{right:0px}.right-5{right:1.25rem}.top-4{top:1rem}.z-\[100\]{z-index:100}.z-10{z-index:10}.mx-5{margin-left:1.25rem;margin-right:1.25rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mt-5{margin-top:1.25rem}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-full{height:100%}.h-16{height:4rem}.h-4{height:1rem}.h-5{height:1.25rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-full{width:100%}.w-16{width:4rem}.w-4{width:1rem}.w-5{width:1.25rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-center{align-items:center}.justify-center{justify-content:center}.gap-3{gap:0.75rem}.gap-2{gap:0.5rem}.gap-x-2{column-gap:0.5rem}.gap-y-2{row-gap:0.5rem}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-violet-100{--tw-border-opacity:1;border-color:rgb(237 233 254 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-violet-50{--tw-bg-opacity:1;background-color:rgb(245 243 255 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-violet-100{--tw-bg-opacity:1;background-color:rgb(237 233 254 / var(--tw-bg-opacity, 1))}.bg-violet-600{--tw-bg-opacity:1;background-color:rgb(124 58 237 / var(--tw-bg-opacity, 1))}.p-0{padding:0px}.p-4{padding:1rem}.p-1{padding:0.25rem}.p-2\.5{padding:0.625rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pl-9{padding-left:2.25rem}.pr-4{padding-right:1rem}.pb-24{padding-bottom:6rem}.pl-8{padding-left:2rem}.pt-10{padding-top:2.5rem}.text-center{text-align:center}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.tracking-wider{letter-spacing:0.05em}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-violet-500{--tw-text-opacity:1;color:rgb(139 92 246 / var(--tw-text-opacity, 1))}.text-violet-600{--tw-text-opacity:1;color:rgb(124 58 237 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_-10px_20px_-5px_rgba\(0\2c 0\2c 0\2c 0\.05\)\]{--tw-shadow:0 -10px 20px -5px rgba(0,0,0,0.05);--tw-shadow-colored:0 -10px 20px -5px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-violet-900\/20{--tw-shadow-color:rgb(76 29 149 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.shadow-violet-600\/30{--tw-shadow-color:rgb(124 58 237 / 0.3);--tw-shadow:var(--tw-shadow-colored)}.outline-none{outline:2px solid transparent;outline-offset:2px}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-violet-50:hover{--tw-bg-opacity:1;background-color:rgb(245 243 255 / var(--tw-bg-opacity, 1))}.hover\:bg-violet-700:hover{--tw-bg-opacity:1;background-color:rgb(109 40 217 / var(--tw-bg-opacity, 1))}.hover\:text-violet-600:hover{--tw-text-opacity:1;color:rgb(124 58 237 / var(--tw-text-opacity, 1))}.hover\:text-violet-700:hover{--tw-text-opacity:1;color:rgb(109 40 217 / var(--tw-text-opacity, 1))}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-violet-500\/50:focus{--tw-ring-color:rgb(139 92 246 / 0.5)}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.disabled\:opacity-50:disabled{opacity:0.5}.disabled\:active\:scale-100:active:disabled{--tw-scale-x:1;--tw-scale-y:1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:h-\[800px\]{height:800px}.sm\:w-\[420px\]{width:420px}.sm\:rounded-3xl{border-radius:1.5rem}.sm\:rounded-b-3xl{border-bottom-right-radius:1.5rem;border-bottom-left-radius:1.5rem}.sm\:p-4{padding:1rem}}</style></head>
+<body class="font-sans text-slate-800 bg-violet-50 min-h-screen flex items-center justify-center p-0 sm:p-4">
+    
+    <!-- 메인 앱 컨테이너 -->
+    <div class="w-full h-full sm:h-[800px] sm:w-[420px] sm:rounded-3xl overflow-hidden shadow-2xl shadow-violet-900/20 bg-white relative flex flex-col border border-violet-100">
+        
+        <!-- 퀴즈 동적 렌더링 영역 -->
+        <div id="app" class="w-full h-full flex flex-col relative overflow-hidden">
+    <div class="flex-1 overflow-y-auto pb-24 custom-scrollbar flex flex-col h-full">
+        <div class="text-center mb-4 pt-10 px-5 shrink-0 relative">
+            <button onclick="openSearch()" class="absolute top-4 right-5 w-10 h-10 bg-white rounded-full shadow-sm text-violet-600 hover:bg-violet-50 flex items-center justify-center border border-violet-100 transition-all" title="단어 사전 검색">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-violet-100 text-violet-600 mb-4 shadow-inner">
+                <i class="fa-solid fa-book-bookmark text-3xl"></i>
+            </div>
+            <h1 class="text-2xl font-extrabold text-slate-800 mb-1">
+                주제·소재편 VOCA
+            </h1>
+            <p class="text-violet-600 font-medium">EBS 수능특강 영어 Part II</p>
+            
+            <button onclick="downloadApp()" class="mt-5 text-sm bg-slate-800 hover:bg-slate-700 text-white py-2.5 px-6 rounded-full font-bold transition-transform transform active:scale-95 inline-flex items-center gap-2 shadow-md">
+                <i class="fa-solid fa-download"></i> 이 앱을 파일로 다운로드
+            </button>
+        </div>
+
+        
+
+        <div class="bg-white rounded-2xl shadow-sm p-6 mb-6 mx-5 border border-slate-100 shrink-0">
+            <h2 class="text-lg font-bold mb-4 flex items-center gap-2 text-slate-800">
+                <i class="fa-solid fa-sliders text-violet-500"></i> 새 학습 범위 선택
+            </h2>
+            
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(21)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                21강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(21, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(21, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(21, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(22)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                22강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(22, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(22, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(22, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(23)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                23강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(23, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(23, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(23, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(24)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                24강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(24, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(24, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(24, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(25)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                25강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(25, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(25, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(25, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(26)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                26강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(26, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(26, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(26, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(27)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                27강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(27, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(27, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(27, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(28)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                28강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(28, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(28, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(28, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(29)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                29강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(29, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(29, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(29, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleChapter(30)" class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                30강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(30, '01')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 01
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(30, '02')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 02
+            </label>
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" checked="" onchange="toggleExercise(30, '03')" class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 03
+            </label></div>
+        </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm p-6 mb-6 mx-5 border border-slate-100 shrink-0">
+            <h2 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-gear text-violet-500"></i> 퀴즈 설정
+            </h2>
+            
+            <div class="mb-5">
+                <p class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-wider">문제 유형</p>
+                <div class="flex bg-slate-100 p-1 rounded-xl">
+                    <button onclick="setQuizMode('enToKo')" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all text-slate-500">영 ➔ 한</button>
+                    <button onclick="setQuizMode('koToEn')" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all text-slate-500">한 ➔ 영</button>
+                    <button onclick="setQuizMode('mixed')" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all bg-white shadow-sm text-violet-600">혼합</button>
+                </div>
+            </div>
+
+            <div>
+                <p class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-wider">출제 순서</p>
+                <div class="flex bg-slate-100 p-1 rounded-xl">
+                    <button onclick="setIsRandom(false)" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all bg-white shadow-sm text-violet-600">순서대로</button>
+                    <button onclick="setIsRandom(true)" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all text-slate-500">랜덤 섞기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 하단 고정 버튼 -->
+    <div class="p-5 bg-white sm:rounded-b-3xl absolute bottom-0 left-0 right-0 border-t border-slate-100 z-10 shadow-[0_-10px_20px_-5px_rgba(0,0,0,0.05)]">
+        <button onclick="startQuiz()" class="w-full bg-violet-600 hover:bg-violet-700 text-white font-extrabold py-4 px-6 rounded-2xl shadow-lg shadow-violet-600/30 transition-transform transform active:scale-95 disabled:opacity-50 disabled:active:scale-100 flex items-center justify-center gap-2 text-lg">
+            <i class="fa-solid fa-play"></i>
+            새로 시작하기
+        </button>
+    </div>
+    </div>
+
+        <!-- 독립적인 단어 검색 모달창 -->
+        <div id="searchModal" class="hidden absolute inset-0 z-[100] bg-slate-50 flex flex-col transition-all">
+            <!-- 검색창 헤더 -->
+            <div class="flex items-center gap-3 p-4 bg-white border-b border-slate-100 shadow-sm shrink-0">
+                <button onclick="closeSearch()" class="w-10 h-10 flex items-center justify-center text-slate-500 hover:bg-slate-100 rounded-full transition-all">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </button>
+                <div class="flex-1 relative">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input type="text" id="searchInput" oninput="handleSearch(this.value)" placeholder="영어 단어 또는 뜻 검색..." class="w-full bg-slate-100 text-slate-800 text-sm font-bold rounded-xl py-2.5 pl-9 pr-4 outline-none focus:ring-2 focus:ring-violet-500/50 transition-all">
+                </div>
+            </div>
+            <!-- 검색 결과 리스트 -->
+            <div id="searchResults" class="flex-1 overflow-y-auto p-4 space-y-3 custom-scrollbar">
+                <!-- 결과가 여기에 자바스크립트로 주입됩니다 -->
+            </div>
+        </div>
+
+    </div>
+
+<script>
+// --- 1. 단어 데이터 (중복 제거 및 완벽 병합 302단어) ---
+const WORD_DATA = [
+  // 21강 01 (18)
+  { id: 1, ch: 21, ex: '01', en: 'revolutionize', ko: '혁신을 가져오다' },
+  { id: 2, ch: 21, ex: '01', en: 'spatially', ko: '공간적으로' },
+  { id: 3, ch: 21, ex: '01', en: 'explicit', ko: '명시적인' },
+  { id: 4, ch: 21, ex: '01', en: 'analyze', ko: '분석하다' },
+  { id: 5, ch: 21, ex: '01', en: 'precise', ko: '정확한' },
+  { id: 6, ch: 21, ex: '01', en: 'referent', ko: '지시 대상' },
+  { id: 7, ch: 21, ex: '01', en: 'anthropology', ko: '인류학' },
+  { id: 8, ch: 21, ex: '01', en: 'custom', ko: '관행, 관습' },
+  { id: 9, ch: 21, ex: '01', en: 'informant', ko: '정보 제공자' },
+  { id: 10, ch: 21, ex: '01', en: 'confidentiality', ko: '비밀 보호' },
+  { id: 11, ch: 21, ex: '01', en: 'extreme', ko: '극단, 극도, 극단적인' },
+  { id: 12, ch: 21, ex: '01', en: 'unjustified', ko: '정당하지 않은' },
+  { id: 13, ch: 21, ex: '01', en: 'geography', ko: '지리학' },
+  { id: 14, ch: 21, ex: '01', en: 'locate', ko: '표시하다, 찾아내다' },
+  { id: 15, ch: 21, ex: '01', en: 'persist', ko: '끈질기게 계속하다, 지속하다, 유지하다' },
+  { id: 16, ch: 21, ex: '01', en: 'convince', ko: '납득시키다' },
+  { id: 17, ch: 21, ex: '01', en: 'fundamentally', ko: '본질적으로, 기본적으로' },
+  { id: 18, ch: 21, ex: '01', en: 'dynamics', ko: '역학' },
+
+  // 21강 02 (9)
+  { id: 19, ch: 21, ex: '02', en: 'deceive', ko: '속이다' },
+  { id: 20, ch: 21, ex: '02', en: 'take up', ko: '~을 다루다, ~을 받아들여 논하다' },
+  { id: 21, ch: 21, ex: '02', en: 'no more than', ko: '단지 ~에 불과한' },
+  { id: 22, ch: 21, ex: '02', en: 'power', ko: '(신적인) 존재' },
+  { id: 23, ch: 21, ex: '02', en: 'reason', ko: '추론하다' },
+  { id: 24, ch: 21, ex: '02', en: 'false', ko: '거짓의, 틀린' },
+  { id: 25, ch: 21, ex: '02', en: 'impression', ko: '인상' },
+  { id: 26, ch: 21, ex: '02', en: 'bent', ko: '구부러진' },
+  { id: 27, ch: 21, ex: '02', en: 'unreliable', ko: '신뢰할 수 없는' },
+
+  // 21강 03 (9)
+  { id: 28, ch: 21, ex: '03', en: 'deep-freeze', ko: '급속 냉동의, 매우 차가운' },
+  { id: 29, ch: 21, ex: '03', en: 'starve', ko: '굶주리다' },
+  { id: 30, ch: 21, ex: '03', en: 'in exchange for', ko: '~에 대한 보답으로, ~에 대한 대가로' },
+  { id: 31, ch: 21, ex: '03', en: 'generosity', ko: '관대함' },
+  { id: 32, ch: 21, ex: '03', en: 'unpredictable', ko: '예측 불가능한' },
+  { id: 33, ch: 21, ex: '03', en: 'as opposed to', ko: '~과는 다르게, ~과는 대조적으로' },
+  { id: 34, ch: 21, ex: '03', en: 'mutual', ko: '상호 간의' },
+  { id: 35, ch: 21, ex: '03', en: 'insurance', ko: '보험' },
+  { id: 36, ch: 21, ex: '03', en: 'policy', ko: '(보험) 증권, 방책' },
+
+  // 22강 01 (15)
+  { id: 37, ch: 22, ex: '01', en: 'connectivity', ko: '연결성' },
+  { id: 38, ch: 22, ex: '01', en: 'capacity', ko: '능력' },
+  { id: 39, ch: 22, ex: '01', en: 'landscape', ko: '경관, 지형' },
+  { id: 40, ch: 22, ex: '01', en: 'conservation', ko: '보전, 보존' },
+  { id: 41, ch: 22, ex: '01', en: 'perspective', ko: '관점' },
+  { id: 42, ch: 22, ex: '01', en: 'wander', ko: '돌아다니다, 배회하다' },
+  { id: 43, ch: 22, ex: '01', en: 'substantially', ko: '크게, 상당히' },
+  { id: 44, ch: 22, ex: '01', en: 'alter', ko: '바꾸다, 변화시키다' },
+  { id: 45, ch: 22, ex: '01', en: 'barrier', ko: '장벽' },
+  { id: 46, ch: 22, ex: '01', en: 'effectively', ko: '실질적으로, 사실상, 효과적으로' },
+  { id: 47, ch: 22, ex: '01', en: 'eliminate', ko: '제거하다, 배제하다' },
+  { id: 48, ch: 22, ex: '01', en: 'previously', ko: '이전에' },
+  { id: 49, ch: 22, ex: '01', en: 'permanently', ko: '영구적으로' },
+  { id: 50, ch: 22, ex: '01', en: 'halt', ko: '중단하다' },
+  { id: 51, ch: 22, ex: '01', en: 'breeding', ko: '번식' },
+
+  // 22강 02 (10)
+  { id: 52, ch: 22, ex: '02', en: 'enhance', ko: '강화하다' },
+  { id: 53, ch: 22, ex: '02', en: 'biopower', ko: '바이오 발전' },
+  { id: 54, ch: 22, ex: '02', en: 'utility', ko: '공공 에너지 서비스' },
+  { id: 55, ch: 22, ex: '02', en: 'sustainable', ko: '지속 가능한' },
+  { id: 56, ch: 22, ex: '02', en: 'obtain', ko: '얻다' },
+  { id: 57, ch: 22, ex: '02', en: 'pulp mill', ko: '펄프 공장' },
+  { id: 58, ch: 22, ex: '02', en: 'emission', ko: '배출' },
+  { id: 59, ch: 22, ex: '02', en: 'capture', ko: '포집하다' },
+  { id: 60, ch: 22, ex: '02', en: 'landfill', ko: '(쓰레기) 매립지, 쓰레기 매립지' },
+  { id: 61, ch: 22, ex: '02', en: 'potent', ko: '강력한' },
+
+  // 22강 03 (23)
+  { id: 62, ch: 22, ex: '03', en: 'cut down on', ko: '~을 줄이다' },
+  { id: 63, ch: 22, ex: '03', en: 'replace', ko: '대체하다' },
+  { id: 64, ch: 22, ex: '03', en: 'contain', ko: '포함하다' },
+  { id: 65, ch: 22, ex: '03', en: 'appreciable', ko: '주목할 만한' },
+  { id: 66, ch: 22, ex: '03', en: 'content', ko: '함량, 함유량, 내용률' },
+  { id: 67, ch: 22, ex: '03', en: 'deprive', ko: '빼앗다' },
+  { id: 68, ch: 22, ex: '03', en: 'decomposition', ko: '분해' },
+  { id: 69, ch: 22, ex: '03', en: 'rural', ko: '농촌의, 시골의' },
+  { id: 70, ch: 22, ex: '03', en: 'interference', ko: '간섭' },
+  { id: 71, ch: 22, ex: '03', en: 'exceed', ko: '초과하다' },
+  { id: 72, ch: 22, ex: '03', en: 'carrying capacity', ko: '수용력' },
+  { id: 73, ch: 22, ex: '03', en: 'disastrous', ko: '재앙인' },
+  { id: 74, ch: 22, ex: '03', en: 'intervention', ko: '개입' },
+  { id: 75, ch: 22, ex: '03', en: 'modify', ko: '바꾸다, 수정하다' },
+  { id: 76, ch: 22, ex: '03', en: 'keystone species', ko: '핵심종' },
+  { id: 77, ch: 22, ex: '03', en: 'diversify', ko: '다양화하다' },
+  { id: 78, ch: 22, ex: '03', en: 'occupy', ko: '점유하다' },
+  { id: 79, ch: 22, ex: '03', en: 'browse', ko: '뜯어 먹다' },
+  { id: 80, ch: 22, ex: '03', en: 'seed', ko: '씨앗' },
+  { id: 81, ch: 22, ex: '03', en: 'maintain', ko: '유지하다, 주장하다' },
+  { id: 82, ch: 22, ex: '03', en: 'beneficial', ko: '유익한, 이로운' },
+  { id: 83, ch: 22, ex: '03', en: 'negligible', ko: '무시해도 될 정도의' },
+  { id: 84, ch: 22, ex: '03', en: 'as far as ~ be concerned', ko: '~의 입장에서는, ~에 관해서는' },
+
+  // 23강 01 (6)
+  { id: 85, ch: 23, ex: '01', en: 'motion', ko: '운동, 움직임' },
+  { id: 86, ch: 23, ex: '01', en: 'relative', ko: '상대적인' },
+  { id: 87, ch: 23, ex: '01', en: 'relevant', ko: '유의미한, 적절한, 관련 있는' },
+  { id: 88, ch: 23, ex: '01', en: 'stretch', ko: '뻗다' },
+  { id: 89, ch: 23, ex: '01', en: 'bullet', ko: '총알' },
+  { id: 90, ch: 23, ex: '01', en: 'air drag', ko: '공기 저항' },
+
+  // 23강 02 (6)
+  { id: 91, ch: 23, ex: '02', en: 'astronomer', ko: '천문학자' },
+  { id: 92, ch: 23, ex: '02', en: 'devise', ko: '고안하다' },
+  { id: 93, ch: 23, ex: '02', en: 'catalog', ko: '분류하다' },
+  { id: 94, ch: 23, ex: '02', en: 'star chart', ko: '별자리표' },
+  { id: 95, ch: 23, ex: '02', en: 'account for', ko: '~을 설명하다' },
+  { id: 96, ch: 23, ex: '02', en: 'orbit', ko: '궤도' },
+
+  // 23강 03 (11)
+  { id: 97, ch: 23, ex: '03', en: 'confine', ko: '국한시키다' },
+  { id: 98, ch: 23, ex: '03', en: 'inhabit', ko: '서식하다' },
+  { id: 99, ch: 23, ex: '03', en: 'pool', ko: '웅덩이' },
+  { id: 100, ch: 23, ex: '03', en: 'homely', ko: '흔한' },
+  { id: 101, ch: 23, ex: '03', en: 'organism', ko: '생물, 유기체' },
+  { id: 102, ch: 23, ex: '03', en: 'rot', ko: '썩히다' },
+  { id: 103, ch: 23, ex: '03', en: 'timber', ko: '목재' },
+  { id: 104, ch: 23, ex: '03', en: 'microorganism', ko: '미생물' },
+  { id: 105, ch: 23, ex: '03', en: 'DNA sequence', ko: 'DNA 서열' },
+  { id: 106, ch: 23, ex: '03', en: 'grossly', ko: '심하게' },
+  { id: 107, ch: 23, ex: '03', en: 'distort', ko: '왜곡하다' },
+
+  // 24강 01 (8)
+  { id: 108, ch: 24, ex: '01', en: 'heritage site', ko: '유적지' },
+  { id: 109, ch: 24, ex: '01', en: 'dominant', ko: '지배적인' },
+  { id: 110, ch: 24, ex: '01', en: 'expansion', ko: '확장' },
+  { id: 111, ch: 24, ex: '01', en: 'monument', ko: '기념물' },
+  { id: 112, ch: 24, ex: '01', en: 'aspect', ko: '측면' },
+  { id: 113, ch: 24, ex: '01', en: 'ethnic', ko: '민족의' },
+  { id: 114, ch: 24, ex: '01', en: 'authentic', ko: '진정한, 실제의' },
+  { id: 115, ch: 24, ex: '01', en: 'intimate', ko: '친밀한' },
+
+  // 24강 02 (11)
+  { id: 116, ch: 24, ex: '02', en: 'standardize', ko: '표준화하다' },
+  { id: 117, ch: 24, ex: '02', en: 'quarterback', ko: '쿼터백(전위와 하프백의 중간 위치에서 뛰면서 공격을 지휘하는 선수)' },
+  { id: 118, ch: 24, ex: '02', en: 'NFL', ko: '미국 프로 미식축구 연맹' },
+  { id: 119, ch: 24, ex: '02', en: 'category', ko: '범주' },
+  { id: 120, ch: 24, ex: '02', en: 'interception', ko: '가로채기' },
+  { id: 121, ch: 24, ex: '02', en: 'touchdown', ko: '터치다운(공을 가진 사람이 골라인을 넘거나 또는 엔드존으로 들어가는 것)' },
+  { id: 122, ch: 24, ex: '02', en: 'livelihood', ko: '생계' },
+  { id: 123, ch: 24, ex: '02', en: 'negotiate', ko: '협상하다' },
+  { id: 124, ch: 24, ex: '02', en: 'unsatisfactory', ko: '만족스럽지 못한' },
+  { id: 125, ch: 24, ex: '02', en: 'virtual', ko: '가상의' },
+  { id: 126, ch: 24, ex: '02', en: 'jackpot', ko: '거액의 상금, 대박' },
+
+  // 24강 03 (5)
+  { id: 127, ch: 24, ex: '03', en: 'exclusive', ko: '(상품 등이) 다른 곳에서는 살 수 없는, 독특한, 유일한' },
+  { id: 128, ch: 24, ex: '03', en: 'round trip', ko: '왕복의' },
+  { id: 129, ch: 24, ex: '03', en: 'charming', ko: '매력적인, 멋진' },
+  { id: 130, ch: 24, ex: '03', en: 'in comfort', ko: '편안하게, 안락하게' },
+  { id: 131, ch: 24, ex: '03', en: 'gift certificate', ko: '상품권' },
+
+  // 25강 01 (10)
+  { id: 132, ch: 25, ex: '01', en: 'necessitate', ko: '불가피하게 만들다' },
+  { id: 133, ch: 25, ex: '01', en: 'yield to', ko: '~으로 대체되다' },
+  { id: 134, ch: 25, ex: '01', en: 'self-imposed', ko: '스스로 부과한' },
+  { id: 135, ch: 25, ex: '01', en: 'imposition', ko: '부과' },
+  { id: 136, ch: 25, ex: '01', en: 'appropriate', ko: '적절한' },
+  { id: 137, ch: 25, ex: '01', en: 'attainment', ko: '달성' },
+  { id: 138, ch: 25, ex: '01', en: 'obligation', ko: '의무' },
+  { id: 139, ch: 25, ex: '01', en: 'courtesy', ko: '예의' },
+  { id: 140, ch: 25, ex: '01', en: 'civility', ko: '정중함, 공손함' },
+  { id: 141, ch: 25, ex: '01', en: 'imply', ko: '의미하다, 암시하다' },
+
+  // 25강 02 (10)
+  { id: 142, ch: 25, ex: '02', en: 'criticize', ko: '비판하다' },
+  { id: 143, ch: 25, ex: '02', en: 'guilty', ko: '죄책감이 드는' },
+  { id: 144, ch: 25, ex: '02', en: 'activate', ko: '활성화하다' },
+  { id: 145, ch: 25, ex: '02', en: 'trigger', ko: '촉발하다' },
+  { id: 146, ch: 25, ex: '02', en: 'defensive', ko: '방어적인' },
+  { id: 147, ch: 25, ex: '02', en: 'rigid', ko: '경직된' },
+  { id: 148, ch: 25, ex: '02', en: 'release', ko: '방출하다' },
+  { id: 149, ch: 25, ex: '02', en: 'neurotransmitter', ko: '신경전달물질' },
+  { id: 150, ch: 25, ex: '02', en: 'conversely', ko: '반대로' },
+  { id: 151, ch: 25, ex: '02', en: 'regulation', ko: '조절' },
+
+  // 25강 03 (11)
+  { id: 152, ch: 25, ex: '03', en: 'conscious', ko: '의식적인' },
+  { id: 153, ch: 25, ex: '03', en: 'awareness', ko: '인식' },
+  { id: 154, ch: 25, ex: '03', en: 'illustrate', ko: '설명하다' },
+  { id: 155, ch: 25, ex: '03', en: 'identification', ko: '식별' },
+  { id: 156, ch: 25, ex: '03', en: 'sequence', ko: '순서' },
+  { id: 157, ch: 25, ex: '03', en: 'blinker', ko: '깜빡이' },
+  { id: 158, ch: 25, ex: '03', en: 'clutch', ko: '(자동차의) 클러치판' },
+  { id: 159, ch: 25, ex: '03', en: 'transferable', ko: '(다른 것에) 적용 가능한, 전이 가능한' },
+  { id: 160, ch: 25, ex: '03', en: 'implicitly', ko: '은연중에' },
+  { id: 161, ch: 25, ex: '03', en: 'confirm', ko: '확인하다' },
+  { id: 162, ch: 25, ex: '03', en: 'billiard', ko: '당구의' },
+
+  // 26강 01 (13)
+  { id: 163, ch: 26, ex: '01', en: 'hotplate', ko: '가열판' },
+  { id: 164, ch: 26, ex: '01', en: 'sculpture', ko: '조각(품)' },
+  { id: 165, ch: 26, ex: '01', en: 'barely', ko: '간신히, 겨우' },
+  { id: 166, ch: 26, ex: '01', en: 'plastic wrap', ko: '비닐 랩' },
+  { id: 167, ch: 26, ex: '01', en: 'foothold', ko: '발판' },
+  { id: 168, ch: 26, ex: '01', en: 'inspiration', ko: '영감' },
+  { id: 169, ch: 26, ex: '01', en: 'furnishing', ko: '가구' },
+  { id: 170, ch: 26, ex: '01', en: 'stack', ko: '쌓다' },
+  { id: 171, ch: 26, ex: '01', en: 'component', ko: '요소' },
+  { id: 172, ch: 26, ex: '01', en: 'affect', ko: '영향을 미치다' },
+  { id: 173, ch: 26, ex: '01', en: 'originate', ko: '생겨나다, 기원하다' },
+  { id: 174, ch: 26, ex: '01', en: 'aesthetician', ko: '미학자' },
+  { id: 175, ch: 26, ex: '01', en: 'singleton', ko: '단독 개체' },
+
+  // 26강 02 (19)
+  { id: 176, ch: 26, ex: '02', en: 'linguist', ko: '언어학자' },
+  { id: 177, ch: 26, ex: '02', en: 'typically', ko: '일반적으로' },
+  { id: 178, ch: 26, ex: '02', en: 'distinguish', ko: '구분하다, 구별하다' },
+  { id: 179, ch: 26, ex: '02', en: 'depending on', ko: '~에 따라' },
+  { id: 180, ch: 26, ex: '02', en: 'convey', ko: '전달하다' },
+  { id: 181, ch: 26, ex: '02', en: 'intentionally', ko: '의도적으로' },
+  { id: 182, ch: 26, ex: '02', en: 'deliberate', ko: '의도적인' },
+  { id: 183, ch: 26, ex: '02', en: 'involuntary', ko: '무의식적인' },
+  { id: 184, ch: 26, ex: '02', en: 'blink', ko: '(눈) 깜빡임' },
+  { id: 185, ch: 26, ex: '02', en: 'interpret', ko: '해석하다' },
+  { id: 186, ch: 26, ex: '02', en: 'insult', ko: '모욕, 무례' },
+  { id: 187, ch: 26, ex: '02', en: 'assume', ko: '간주하다, 추정하다' },
+  { id: 188, ch: 26, ex: '02', en: 'convention', ko: '관습, 관례' },
+  { id: 189, ch: 26, ex: '02', en: 'hence', ko: '따라서, 그러므로' },
+  { id: 190, ch: 26, ex: '02', en: 'preserve', ko: '보존하다' },
+  { id: 191, ch: 26, ex: '02', en: 'unique', ko: '고유한' },
+  { id: 192, ch: 26, ex: '02', en: 'ritual', ko: '의식' },
+  { id: 193, ch: 26, ex: '02', en: 'vital', ko: '지극히 중요한' },
+  { id: 194, ch: 26, ex: '02', en: 'continuity', ko: '지속성' },
+
+  // 26강 03 (7)
+  { id: 195, ch: 26, ex: '03', en: 'perception', ko: '인식' },
+  { id: 196, ch: 26, ex: '03', en: 'regardless of', ko: '~과 관계없이' },
+  { id: 197, ch: 26, ex: '03', en: 'universal', ko: '보편적인' },
+  { id: 198, ch: 26, ex: '03', en: 'Mandarin', ko: '표준 중국어' },
+  { id: 199, ch: 26, ex: '03', en: 'absorbed', ko: '몰입한' },
+  { id: 200, ch: 26, ex: '03', en: 'literary', ko: '문학의' },
+  { id: 201, ch: 26, ex: '03', en: 'subjective', ko: '주관적인' },
+
+  // 27강 01 (4)
+  { id: 202, ch: 27, ex: '01', en: 'prominent', ko: '두드러진' },
+  { id: 203, ch: 27, ex: '01', en: 'rebellion', ko: '반란' },
+  { id: 204, ch: 27, ex: '01', en: 'fluid', ko: '유동적인' },
+  { id: 205, ch: 27, ex: '01', en: 'spontaneously', ko: '자생적으로, 자발적으로' },
+
+  // 27강 02 (14)
+  { id: 206, ch: 27, ex: '02', en: 'drastically', ko: '급격하게' },
+  { id: 207, ch: 27, ex: '02', en: 'abundant', ko: '많은, 풍부한' },
+  { id: 208, ch: 27, ex: '02', en: 'residential', ko: '주거의' },
+  { id: 209, ch: 27, ex: '02', en: 'commercial', ko: '상업적인, 상업의' },
+  { id: 210, ch: 27, ex: '02', en: 'promote', ko: '촉진하다' },
+  { id: 211, ch: 27, ex: '02', en: 'high-density', ko: '고밀도의' },
+  { id: 212, ch: 27, ex: '02', en: 'spacious', ko: '넓은' },
+  { id: 213, ch: 27, ex: '02', en: 'flexibility', ko: '유연성' },
+  { id: 214, ch: 27, ex: '02', en: 'commute', ko: '출퇴근하다' },
+  { id: 215, ch: 27, ex: '02', en: 'place emphasis on', ko: '~에 중점을 두다' },
+  { id: 216, ch: 27, ex: '02', en: 'accommodate', ko: '수용하다' },
+  { id: 217, ch: 27, ex: '02', en: 'infrastructure', ko: '사회[공공] 기반 시설' },
+  { id: 218, ch: 27, ex: '02', en: 'instrumental', ko: '(어떤 일을 하는 데) 중요한' },
+  { id: 219, ch: 27, ex: '02', en: 'detach', ko: '분리하다' },
+
+  // 27강 03 (3)
+  { id: 220, ch: 27, ex: '03', en: 'executive', ko: '(기업의) 임원' },
+  { id: 221, ch: 27, ex: '03', en: 'be aware of', ko: '~을 인지하다' },
+  { id: 222, ch: 27, ex: '03', en: 'domain', ko: '분야, 영역' },
+
+  // 28강 01 (9)
+  { id: 223, ch: 28, ex: '01', en: 'savanna', ko: '사바나(열대 지방 등의 나무 없는 대평원)' },
+  { id: 224, ch: 28, ex: '01', en: 'tropical', ko: '열대의' },
+  { id: 225, ch: 28, ex: '01', en: 'implication', ko: '의미, 함축' },
+  { id: 226, ch: 28, ex: '01', en: 'preference', ko: '선호(도)' },
+  { id: 227, ch: 28, ex: '01', en: 'thinly', ko: '드문드문' },
+  { id: 228, ch: 28, ex: '01', en: 'puberty', ko: '사춘기' },
+  { id: 229, ch: 28, ex: '01', en: 'shift', ko: '바뀌다, 이동하다' },
+  { id: 230, ch: 28, ex: '01', en: 'dense', ko: '빽빽한, 울창한' },
+  { id: 231, ch: 28, ex: '01', en: 'presumably', ko: '아마도' },
+
+  // 28강 02 (7)
+  { id: 232, ch: 28, ex: '02', en: 'determine', ko: '판단하다, 알아내다' },
+  { id: 233, ch: 28, ex: '02', en: 'source', ko: '출처' },
+  { id: 234, ch: 28, ex: '02', en: 'accurate', ko: '정확한' },
+  { id: 235, ch: 28, ex: '02', en: 'cognitive', ko: '인지적인' },
+  { id: 236, ch: 28, ex: '02', en: 'deficient', ko: '부족한' },
+  { id: 237, ch: 28, ex: '02', en: 'identify', ko: '식별하다, 알아내다' },
+  { id: 238, ch: 28, ex: '02', en: 'generate', ko: '생성하다' },
+
+  // 28강 03 (4)
+  { id: 239, ch: 28, ex: '03', en: 'outsize', ko: '엄청나게 큰' },
+  { id: 240, ch: 28, ex: '03', en: 'strategy', ko: '전략' },
+  { id: 241, ch: 28, ex: '03', en: 'disarm', ko: '무력화시키다' },
+  { id: 242, ch: 28, ex: '03', en: 'overwrite', ko: '바꿔 쓰다, 덮어 쓰다' },
+  { id: 243, ch: 28, ex: '03', en: 'convincing', ko: '설득력 있는' },
+
+  // 29강 01 (9)
+  { id: 244, ch: 29, ex: '01', en: 'notion', ko: '생각, 개념' },
+  { id: 245, ch: 29, ex: '01', en: 'reside', ko: '존재하다, 거주하다' },
+  { id: 246, ch: 29, ex: '01', en: 'inaccessible', ko: '접근하기 어려운' },
+  { id: 247, ch: 29, ex: '01', en: 'professional', ko: '전문적인, 전문가의' },
+  { id: 248, ch: 29, ex: '01', en: 'substance', ko: '본질, 내용, 물질' },
+  { id: 249, ch: 29, ex: '01', en: 'reflect', ko: '반영하다, 나타내다' },
+  { id: 250, ch: 29, ex: '01', en: 'principle', ko: '원칙, 원리' },
+  { id: 251, ch: 29, ex: '01', en: 'contract law', ko: '계약법' },
+  { id: 252, ch: 29, ex: '01', en: 'count', ko: '(정식으로) 인정되다' },
+
+  // 29강 02 (12)
+  { id: 253, ch: 29, ex: '02', en: 'transform', ko: '변형시키다, 바꾸다' },
+  { id: 254, ch: 29, ex: '02', en: 'marketplace', ko: '시장' },
+  { id: 255, ch: 29, ex: '02', en: 'comparative', ko: '비교의, 비교를 통한' },
+  { id: 256, ch: 29, ex: '02', en: 'instantaneously', ko: '즉시, 즉각적으로' },
+  { id: 257, ch: 29, ex: '02', en: 'transfer', ko: '옮기다, 이동하다' },
+  { id: 258, ch: 29, ex: '02', en: 'retailer', ko: '소매업자, 소매상' },
+  { id: 259, ch: 29, ex: '02', en: 'facilitate', ko: '용이하게 하다' },
+  { id: 260, ch: 29, ex: '02', en: 'livestreaming', ko: '(인터넷) 실시간 방송' },
+  { id: 261, ch: 29, ex: '02', en: 'celebrity', ko: '유명인, (유명) 연예인' },
+  { id: 262, ch: 29, ex: '02', en: 'differentiate', ko: '차별화하다, 구별하다' },
+  { id: 263, ch: 29, ex: '02', en: 'force up', ko: '올리다' },
+  { id: 264, ch: 29, ex: '02', en: 'affordable', ko: '(가격이) 합리적인, 알맞은' },
+
+  // 29강 03 (13)
+  { id: 265, ch: 29, ex: '03', en: 'literally', ko: '말[문자] 그대로' },
+  { id: 266, ch: 29, ex: '03', en: 'environmental', ko: '환경의, 환경과 관련된' },
+  { id: 267, ch: 29, ex: '03', en: 'racism', ko: '인종[민족] 차별(주의)' },
+  { id: 268, ch: 29, ex: '03', en: 'industrial', ko: '산업[공업]의' },
+  { id: 269, ch: 29, ex: '03', en: 'plant', ko: '공장' },
+  { id: 270, ch: 29, ex: '03', en: 'neglected', ko: '방치된' },
+  { id: 271, ch: 29, ex: '03', en: 'run-down', ko: '황폐한, 쇠퇴한' },
+  { id: 272, ch: 29, ex: '03', en: 'hazardous', ko: '위험한' },
+  { id: 273, ch: 29, ex: '03', en: 'disproportionately', ko: '불균형적으로' },
+  { id: 274, ch: 29, ex: '03', en: 'deliberately', ko: '의도적으로, 고의로' },
+  { id: 275, ch: 29, ex: '03', en: 'exposure', ko: '노출' },
+  { id: 276, ch: 29, ex: '03', en: 'pollutant', ko: '오염 물질' },
+  { id: 277, ch: 29, ex: '03', en: 'counterpart', ko: '상대, 대응 관계에 있는 사람[것]' },
+
+  // 30강 01 (6)
+  { id: 278, ch: 30, ex: '01', en: 'moderation', ko: '적당함, 절제' },
+  { id: 279, ch: 30, ex: '01', en: 'occasionally', ko: '가끔' },
+  { id: 280, ch: 30, ex: '01', en: 'immune', ko: '면역의' },
+  { id: 281, ch: 30, ex: '01', en: 'deficiency', ko: '결핍' },
+  { id: 282, ch: 30, ex: '01', en: 'restrict', ko: '제한하다' },
+  { id: 283, ch: 30, ex: '01', en: 'dose', ko: '복용량' },
+
+  // 30강 02 (10)
+  { id: 284, ch: 30, ex: '02', en: 'dietary', ko: '식이의, 음식의' },
+  { id: 285, ch: 30, ex: '02', en: 'consequence', ko: '결과' },
+  { id: 286, ch: 30, ex: '02', en: 'consumption', ko: '섭취' },
+  { id: 287, ch: 30, ex: '02', en: 'inherent', ko: '선천적인' },
+  { id: 288, ch: 30, ex: '02', en: 'consistently', ko: '일관되게' },
+  { id: 289, ch: 30, ex: '02', en: 'contextual', ko: '상황적인' },
+  { id: 290, ch: 30, ex: '02', en: 'set out', ko: '(음식을) 차리다, 내놓다' },
+  { id: 291, ch: 30, ex: '02', en: 'suggestive', ko: '제안하는' },
+  { id: 292, ch: 30, ex: '02', en: 'placement', ko: '배치' },
+  { id: 293, ch: 30, ex: '02', en: 'impulse', ko: '충동' },
+
+  // 30강 03 (9)
+  { id: 294, ch: 30, ex: '03', en: 'reject', ko: '거부하다' },
+  { id: 295, ch: 30, ex: '03', en: 'current', ko: '현재의' },
+  { id: 296, ch: 30, ex: '03', en: 'high-refined-sugar', ko: '고정제당(의)' },
+  { id: 297, ch: 30, ex: '03', en: 'sensory', ko: '감각의' },
+  { id: 298, ch: 30, ex: '03', en: 'transmit', ko: '전달하다' },
+  { id: 299, ch: 30, ex: '03', en: 'breastfed', ko: '모유를 먹는' },
+  { id: 300, ch: 30, ex: '03', en: 'flavor profile', ko: '맛의 구성, (전반적인) 맛의 특징' },
+  { id: 301, ch: 30, ex: '03', en: 'initially', ko: '처음에는' },
+  { id: 302, ch: 30, ex: '03', en: 'go a long way', ko: '크게 도움이 되다' }
+];
+
+// --- 2. 상태 관리 (보라색 테마용 독립 키, 확실한 데이터 초기화를 위해 v5 사용) ---
+const STORAGE_KEY = 'ebs_subject_voca_session_violet_v5';
+
+// 강(Chapter)별 구조화 자동 생성 로직
+const structure = {};
+WORD_DATA.forEach(w => {
+  if (!structure[w.ch]) {
+    structure[w.ch] = [];
+  }
+  if (!structure[w.ch].includes(w.ex)) {
+    structure[w.ch].push(w.ex);
+  }
+});
+
+const allChapters = Object.keys(structure).map(Number).sort((a,b)=>a-b);
+
+let state = {
+    view: 'home', 
+    savedSession: null,
+    selectedChapters: [...allChapters], 
+    selectedExercises: [], 
+    quizMode: 'mixed', 
+    isRandom: false,
+    quizList: [],
+    currentIndex: 0
+};
+
+let autoAdvanceTimeout = null;
+
+// 유틸: 배열 랜덤 섞기
+const shuffleArray = (array) => {
+  const newArray = [...array];
+  for (let i = newArray.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
+  }
+  return newArray;
+};
+
+// --- 3. 로컬 스토리지 데이터 로드 ---
+function loadSavedSession() {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+        state.savedSession = JSON.parse(saved);
+    } else {
+        state.savedSession = null;
+    }
+}
+
+// --- 4. 액션 핸들러 ---
+window.toggleChapter = (chapter) => {
+    const isSelected = state.selectedChapters.includes(chapter);
+    const chapterExercises = structure[chapter].map(ex => `${chapter}-${ex}`);
+    
+    if (isSelected) {
+        state.selectedChapters = state.selectedChapters.filter(c => c !== chapter);
+        state.selectedExercises = state.selectedExercises.filter(ex => !chapterExercises.includes(ex));
+    } else {
+        state.selectedChapters.push(chapter);
+        chapterExercises.forEach(ex => {
+            if (!state.selectedExercises.includes(ex)) state.selectedExercises.push(ex);
+        });
+    }
+    render();
+};
+
+window.toggleExercise = (chapter, exercise) => {
+    const key = `${chapter}-${exercise}`;
+    if (state.selectedExercises.includes(key)) {
+        state.selectedExercises = state.selectedExercises.filter(k => k !== key);
+    } else {
+        state.selectedExercises.push(key);
+    }
+    render();
+};
+
+window.setQuizMode = (mode) => {
+    state.quizMode = mode;
+    render();
+};
+
+window.setIsRandom = (bool) => {
+    state.isRandom = bool;
+    render();
+};
+
+// 문자열 단순화 (유사한 뜻 중복 출제 방지)
+const simplifyStr = (str) => {
+    return str.replace(/[~()[\]]/g, '').replace(/\s+/g, '').trim();
+};
+
+// 퀴즈 문제 목록 생성
+function prepareQuizData(filteredWords, mode) {
+    return filteredWords.map(word => {
+        const isEnToKo = mode === 'enToKo' || (mode === 'mixed' && Math.random() > 0.5);
+        const correctAnswer = isEnToKo ? word.ko : word.en;
+        const questionText = isEnToKo ? word.en : word.ko;
+        const cleanCorrect = simplifyStr(correctAnswer);
+        
+        // 오답 3개 추출 (유사 뜻 배제)
+        const wrongOptions = WORD_DATA
+          .filter(w => {
+              if (w.id === word.id) return false;
+              if (isEnToKo && w.ko === correctAnswer) return false;
+              if (!isEnToKo && w.en === correctAnswer) return false;
+              
+              if (isEnToKo) {
+                  const cleanW = simplifyStr(w.ko);
+                  if (cleanCorrect.length > 2 && cleanW.length > 2 && 
+                     (cleanCorrect.includes(cleanW) || cleanW.includes(cleanCorrect))) {
+                      return false;
+                  }
+              }
+              return true;
+          })
+          .sort(() => 0.5 - Math.random())
+          .slice(0, 3)
+          .map(w => isEnToKo ? w.ko : w.en);
+
+        const options = shuffleArray([correctAnswer, ...wrongOptions]);
+        
+        return {
+            ...word,
+            questionText,
+            correctAnswer,
+            isEnToKo,
+            options,
+            userAnswer: null
+        };
+    });
+}
+
+// 헬퍼: 보조 뜻 찾아주기
+function getOppositeMeaning(text, isEnToKo) {
+    const wordObj = WORD_DATA.find(w => isEnToKo ? w.ko === text : w.en === text);
+    return wordObj ? (isEnToKo ? wordObj.en : wordObj.ko) : '';
+}
+
+window.startQuiz = () => {
+    if (state.selectedExercises.length === 0) return;
+
+    clearProgressSilent(); 
+
+    let filteredWords = WORD_DATA.filter(w => state.selectedExercises.includes(`${w.ch}-${w.ex}`));
+    if (state.isRandom) filteredWords = shuffleArray(filteredWords);
+
+    state.quizList = prepareQuizData(filteredWords, state.quizMode);
+    state.currentIndex = 0;
+    state.view = 'quiz';
+    
+    render();
+};
+
+window.resumeQuiz = () => {
+    if (!state.savedSession) return;
+    
+    state.quizList = state.savedSession.quizList;
+    state.currentIndex = state.savedSession.currentIndex;
+    state.selectedChapters = state.savedSession.selectedChapters;
+    state.selectedExercises = state.savedSession.selectedExercises;
+    state.quizMode = state.savedSession.quizMode;
+    state.isRandom = state.savedSession.isRandom;
+    
+    state.view = 'quiz';
+    render();
+};
+
+window.saveProgress = () => {
+    const sessionData = {
+        quizList: state.quizList,
+        currentIndex: state.currentIndex,
+        selectedChapters: state.selectedChapters,
+        selectedExercises: state.selectedExercises,
+        quizMode: state.quizMode,
+        isRandom: state.isRandom,
+        timestamp: Date.now()
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(sessionData));
+    
+    alert('현재 진행 상황이 안전하게 저장되었습니다!');
+    state.view = 'home';
+    loadSavedSession();
+    render();
+};
+
+window.clearProgress = () => {
+    if(confirm('정말 저장된 학습 기록을 지우시겠습니까?')) {
+        clearProgressSilent();
+        render();
+    }
+};
+
+function clearProgressSilent() {
+    localStorage.removeItem(STORAGE_KEY);
+    state.savedSession = null;
+}
+
+window.goToHome = () => {
+    state.view = 'home';
+    render();
+};
+
+window.downloadApp = () => {
+    const htmlContent = '<!DOCTYPE html>\n<html lang="ko">\n' + document.documentElement.innerHTML + '\n</html>';
+    const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = '수능특강_주제소재편_VOCA_보라.html';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+};
+
+// --- 독립적인 검색 모달 핸들러 ---
+window.openSearch = () => {
+    const modal = document.getElementById('searchModal');
+    modal.classList.remove('hidden');
+    modal.classList.add('modal-enter');
+    document.getElementById('searchInput').focus();
+    window.handleSearch(''); 
+};
+
+window.closeSearch = () => {
+    const modal = document.getElementById('searchModal');
+    modal.classList.add('hidden');
+    modal.classList.remove('modal-enter');
+    document.getElementById('searchInput').value = '';
+};
+
+window.handleSearch = (keyword) => {
+    const container = document.getElementById('searchResults');
+    const lowerKeyword = keyword.toLowerCase().trim();
+    
+    let results = WORD_DATA;
+    if (lowerKeyword) {
+        results = WORD_DATA.filter(w => 
+            w.en.toLowerCase().includes(lowerKeyword) || w.ko.includes(lowerKeyword)
+        );
+    }
+    
+    if(results.length === 0) {
+         container.innerHTML = '<div class="text-center text-slate-400 mt-12 py-10 bg-slate-100 rounded-2xl"><i class="fa-solid fa-magnifying-glass mb-3 text-2xl"></i><p class="font-bold">검색 결과가 없습니다.</p></div>';
+         return;
+    }
+    
+    container.innerHTML = results.map(item => `
+        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex justify-between items-center hover:border-violet-300 transition-colors">
+           <div class="flex flex-col">
+               <span class="font-bold text-slate-800 text-lg">${item.en}</span>
+               <span class="text-sm font-medium text-slate-500 mt-0.5">${item.ko}</span>
+           </div>
+           <div class="text-[10px] bg-violet-100 text-violet-700 px-2 py-1 rounded-md font-bold whitespace-nowrap h-fit">
+               ${item.ch}강-${item.ex}
+           </div>
+        </div>
+    `).join('');
+};
+
+// --- 정답 선택 및 네비게이션 ---
+window.selectOption = (optIndex) => {
+    const currentWord = state.quizList[state.currentIndex];
+    
+    if (currentWord.userAnswer) return; 
+    
+    currentWord.userAnswer = currentWord.options[optIndex];
+    render(); 
+
+    clearTimeout(autoAdvanceTimeout);
+    autoAdvanceTimeout = setTimeout(() => {
+        if (state.currentIndex + 1 < state.quizList.length) {
+            state.currentIndex++;
+            render();
+        } else {
+            window.finishQuiz();
+        }
+    }, 1000);
+};
+
+window.prevQuestion = () => {
+    clearTimeout(autoAdvanceTimeout);
+    if (state.currentIndex > 0) {
+        state.currentIndex--;
+        render();
+    }
+};
+
+window.nextQuestion = () => {
+    clearTimeout(autoAdvanceTimeout);
+    if (state.currentIndex + 1 < state.quizList.length) {
+        state.currentIndex++;
+        render();
+    }
+};
+
+window.finishQuiz = () => {
+    clearTimeout(autoAdvanceTimeout);
+    clearProgressSilent(); 
+    state.view = 'result';
+    render();
+};
+
+
+// --- 5. UI 렌더링 템플릿 (보라색 테마) ---
+function getHomeHTML() {
+    let savedHTML = '';
+    if (state.savedSession) {
+        savedHTML = `
+        <div class="bg-violet-50 border border-violet-200 rounded-2xl shadow-sm p-6 mb-6 mx-5 mt-4">
+            <h2 class="text-lg font-bold text-violet-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-clock-rotate-left"></i> 학습 이어서 하기
+            </h2>
+            <p class="text-sm text-violet-600 mb-4 font-medium">
+                이전에 외우던 단어가 기기에 남아있어요!<br>
+                (진행도: ${state.savedSession.currentIndex + 1} / ${state.savedSession.quizList.length})
+            </p>
+            <div class="flex gap-2">
+                <button onclick="resumeQuiz()" class="flex-1 bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 px-4 rounded-xl shadow transition-transform active:scale-95">
+                    이어서 풀기
+                </button>
+                <button onclick="clearProgress()" class="bg-white border border-violet-200 hover:bg-violet-50 text-violet-600 font-bold py-3 px-4 rounded-xl shadow-sm transition-transform active:scale-95">
+                    기록 지우기
+                </button>
+            </div>
+        </div>
+        `;
+    }
+
+    let chapterHTML = allChapters.map(ch => {
+        let exHTML = structure[ch].sort().map(ex => {
+            const key = `${ch}-${ex}`;
+            const isChecked = state.selectedExercises.includes(key);
+            return `
+            <label class="flex items-center text-sm text-slate-600 cursor-pointer hover:text-violet-600 transition-colors">
+                <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleExercise(${ch}, '${ex}')"
+                       class="w-4 h-4 mr-2 rounded border-gray-300 cursor-pointer">
+                지문 ${ex}
+            </label>`;
+        }).join('');
+
+        return `
+        <div class="mb-5">
+            <label class="flex items-center font-bold text-slate-800 mb-2 p-2.5 bg-slate-100 rounded-xl cursor-pointer hover:bg-violet-50 hover:text-violet-700 transition-colors">
+                <input type="checkbox" ${state.selectedChapters.includes(ch) ? 'checked' : ''} onchange="toggleChapter(${ch})"
+                       class="w-5 h-5 mr-3 rounded border-gray-300 cursor-pointer">
+                ${ch}강 전체 선택
+            </label>
+            <div class="pl-8 grid grid-cols-2 gap-y-2 gap-x-2">${exHTML}</div>
+        </div>`;
+    }).join('');
+
+    const startBtnDisabled = state.selectedExercises.length === 0;
+
+    return `
+    <div class="flex-1 overflow-y-auto pb-24 custom-scrollbar flex flex-col h-full">
+        <div class="text-center mb-4 pt-10 px-5 shrink-0 relative">
+            <button onclick="openSearch()" class="absolute top-4 right-5 w-10 h-10 bg-white rounded-full shadow-sm text-violet-600 hover:bg-violet-50 flex items-center justify-center border border-violet-100 transition-all" title="단어 사전 검색">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-violet-100 text-violet-600 mb-4 shadow-inner">
+                <i class="fa-solid fa-book-bookmark text-3xl"></i>
+            </div>
+            <h1 class="text-2xl font-extrabold text-slate-800 mb-1">
+                주제·소재편 VOCA
+            </h1>
+            <p class="text-violet-600 font-medium">EBS 수능특강 영어 Part II</p>
+            
+            <button onclick="downloadApp()" class="mt-5 text-sm bg-slate-800 hover:bg-slate-700 text-white py-2.5 px-6 rounded-full font-bold transition-transform transform active:scale-95 inline-flex items-center gap-2 shadow-md">
+                <i class="fa-solid fa-download"></i> 이 앱을 파일로 다운로드
+            </button>
+        </div>
+
+        ${savedHTML}
+
+        <div class="bg-white rounded-2xl shadow-sm p-6 mb-6 mx-5 border border-slate-100 shrink-0">
+            <h2 class="text-lg font-bold mb-4 flex items-center gap-2 text-slate-800">
+                <i class="fa-solid fa-sliders text-violet-500"></i> 새 학습 범위 선택
+            </h2>
+            ${chapterHTML}
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm p-6 mb-6 mx-5 border border-slate-100 shrink-0">
+            <h2 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-gear text-violet-500"></i> 퀴즈 설정
+            </h2>
+            
+            <div class="mb-5">
+                <p class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-wider">문제 유형</p>
+                <div class="flex bg-slate-100 p-1 rounded-xl">
+                    <button onclick="setQuizMode('enToKo')" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all ${state.quizMode === 'enToKo' ? 'bg-white shadow-sm text-violet-600' : 'text-slate-500'}">영 ➔ 한</button>
+                    <button onclick="setQuizMode('koToEn')" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all ${state.quizMode === 'koToEn' ? 'bg-white shadow-sm text-violet-600' : 'text-slate-500'}">한 ➔ 영</button>
+                    <button onclick="setQuizMode('mixed')" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all ${state.quizMode === 'mixed' ? 'bg-white shadow-sm text-violet-600' : 'text-slate-500'}">혼합</button>
+                </div>
+            </div>
+
+            <div>
+                <p class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-wider">출제 순서</p>
+                <div class="flex bg-slate-100 p-1 rounded-xl">
+                    <button onclick="setIsRandom(false)" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all ${!state.isRandom ? 'bg-white shadow-sm text-violet-600' : 'text-slate-500'}">순서대로</button>
+                    <button onclick="setIsRandom(true)" class="flex-1 py-2.5 text-sm font-bold rounded-lg transition-all ${state.isRandom ? 'bg-white shadow-sm text-violet-600' : 'text-slate-500'}">랜덤 섞기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 하단 고정 버튼 -->
+    <div class="p-5 bg-white sm:rounded-b-3xl absolute bottom-0 left-0 right-0 border-t border-slate-100 z-10 shadow-[0_-10px_20px_-5px_rgba(0,0,0,0.05)]">
+        <button onclick="startQuiz()" ${startBtnDisabled ? 'disabled' : ''} 
+                class="w-full bg-violet-600 hover:bg-violet-700 text-white font-extrabold py-4 px-6 rounded-2xl shadow-lg shadow-violet-600/30 transition-transform transform active:scale-95 disabled:opacity-50 disabled:active:scale-100 flex items-center justify-center gap-2 text-lg">
+            <i class="fa-solid fa-play"></i>
+            ${state.selectedExercises.length > 0 ? '새로 시작하기' : '범위를 선택하세요'}
+        </button>
+    </div>
+    `;
+}
+
+function getQuizHTML() {
+    const currentWord = state.quizList[state.currentIndex];
+    if (!currentWord) return '';
+
+    const progress = (state.currentIndex / state.quizList.length) * 100;
+    const hasAnswered = !!currentWord.userAnswer;
+
+    let optionsHTML = currentWord.options.map((option, i) => {
+        let btnClass = "w-full p-4 text-left rounded-2xl border-2 transition-all ";
+        let iconHTML = "";
+        
+        if (!hasAnswered) {
+            btnClass += "bg-white border-slate-100 text-slate-700 hover:border-violet-400 hover:bg-violet-50 shadow-sm";
+        } else {
+            if (option === currentWord.correctAnswer) {
+                btnClass += "bg-green-50 border-green-500 text-green-800 shadow-sm";
+                iconHTML = `<i class="fa-solid fa-circle-check text-green-500 text-xl"></i>`;
+            } else if (option === currentWord.userAnswer) {
+                btnClass += "bg-rose-50 border-rose-500 text-rose-800 shadow-sm";
+                iconHTML = `<i class="fa-solid fa-circle-xmark text-rose-500 text-xl"></i>`;
+            } else {
+                btnClass += "bg-slate-50 border-slate-200 text-slate-400 opacity-60";
+            }
+        }
+
+        const subText = hasAnswered ? `<div class="text-sm font-medium mt-1 opacity-70">${getOppositeMeaning(option, currentWord.isEnToKo)}</div>` : '';
+
+        return `
+        <button ${hasAnswered ? 'disabled' : ''} onclick="selectOption(${i})" class="${btnClass}">
+            <div class="flex justify-between items-center">
+                <div class="flex flex-col">
+                    <span class="text-lg font-bold">${option}</span>
+                    ${subText}
+                </div>
+                ${iconHTML}
+            </div>
+        </button>`;
+    }).join('');
+
+    const isLast = state.currentIndex === state.quizList.length - 1;
+
+    return `
+    <div class="flex-1 flex flex-col p-6 overflow-y-auto bg-slate-50 custom-scrollbar pb-10">
+        <!-- 상단 헤더 -->
+        <div class="flex items-center justify-between mb-6 shrink-0">
+            <button onclick="goToHome()" class="w-10 h-10 flex items-center justify-center text-slate-500 hover:bg-white hover:shadow-sm rounded-full transition-all border border-transparent hover:border-slate-200" title="저장하지 않고 홈으로">
+                <i class="fa-solid fa-house"></i>
+            </button>
+            
+            <div class="flex items-center gap-2">
+                <button onclick="openSearch()" class="w-10 h-10 flex items-center justify-center text-violet-600 bg-violet-50 hover:bg-violet-100 rounded-full transition-all" title="단어 검색">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <button onclick="saveProgress()" 
+                        class="flex items-center gap-1.5 px-3 py-2 bg-violet-100 hover:bg-violet-200 text-violet-800 rounded-xl text-sm font-bold transition-colors" title="현재 진행 상황 저장하기">
+                    <i class="fa-solid fa-floppy-disk"></i> 저장
+                </button>
+            </div>
+        </div>
+        
+        <!-- 진행 바 및 카운터 -->
+        <div class="w-full bg-slate-200 rounded-full h-4 mb-8 overflow-hidden shrink-0 flex items-center relative shadow-inner">
+            <div class="bg-violet-500 h-full rounded-full transition-all duration-300 ease-out" style="width: ${progress}%"></div>
+            <!-- 중앙 고정 카운터 텍스트 -->
+            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <span class="text-xs font-black tracking-widest drop-shadow-md text-white mix-blend-difference" style="color: ${progress < 50 ? '#6d28d9' : '#ffffff'}">
+                    ${state.currentIndex + 1} / ${state.quizList.length}
+                </span>
+            </div>
+        </div>
+
+        <div class="flex-1 flex flex-col justify-center mb-2 shrink-0">
+            <div class="text-center mb-8 relative">
+                <span class="absolute -top-6 left-1/2 -translate-x-1/2 inline-block px-3 py-1 bg-violet-600 text-white rounded-full text-xs font-bold shadow-sm whitespace-nowrap">
+                    ${currentWord.ch}강 - 지문 ${currentWord.ex}
+                </span>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 mt-2 relative">
+                    ${hasAnswered ? `<span class="absolute top-3 right-4 text-[10px] font-bold text-slate-400 bg-slate-100 px-2 py-1 rounded-md border border-slate-200"><i class="fa-solid fa-eye text-violet-500"></i> 리뷰 중</span>` : ''}
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-800 break-words leading-tight mt-2">
+                        ${currentWord.questionText}
+                    </h2>
+                </div>
+            </div>
+
+            <div class="space-y-3">
+                ${optionsHTML}
+            </div>
+        </div>
+
+        <!-- 네비게이션 버튼 -->
+        <div class="flex justify-between items-center mt-auto pt-6 gap-3 shrink-0">
+            <button onclick="prevQuestion()" ${state.currentIndex === 0 ? 'disabled' : ''} 
+                    class="flex-1 py-3.5 px-4 rounded-xl font-extrabold flex items-center justify-center gap-2 transition-all ${state.currentIndex === 0 ? 'bg-slate-200 text-slate-400 cursor-not-allowed opacity-50' : 'bg-white border-2 border-violet-200 text-violet-700 hover:bg-violet-50 shadow-sm'}">
+                <i class="fa-solid fa-chevron-left"></i> 이전
+            </button>
+            <button onclick="${isLast ? 'finishQuiz()' : 'nextQuestion()'}" ${!hasAnswered ? 'disabled' : ''} 
+                    class="flex-1 py-3.5 px-4 rounded-xl font-extrabold flex items-center justify-center gap-2 transition-all ${!hasAnswered ? 'bg-slate-200 text-slate-400 cursor-not-allowed opacity-50' : 'bg-violet-600 text-white hover:bg-violet-700 shadow-md shadow-violet-600/20'}">
+                ${isLast ? '결과 확인 <i class="fa-solid fa-flag-checkered"></i>' : '다음 <i class="fa-solid fa-chevron-right"></i>'}
+            </button>
+        </div>
+    </div>
+    `;
+}
+
+function getResultHTML() {
+    const answeredQuestions = state.quizList.filter(q => q.userAnswer);
+    const correctQuestions = answeredQuestions.filter(q => q.userAnswer === q.correctAnswer);
+    const wrongQuestions = answeredQuestions.filter(q => q.userAnswer !== q.correctAnswer);
+
+    const accuracy = Math.round((correctQuestions.length / state.quizList.length) * 100) || 0;
+    
+    let wrongHTML = '';
+    if (wrongQuestions.length > 0) {
+        const listHTML = wrongQuestions.map(item => `
+            <div class="p-4 bg-slate-50 rounded-2xl mb-3 border border-slate-200">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="font-extrabold text-lg text-slate-800">${item.en}</span>
+                    <span class="text-[10px] font-bold px-2 py-1 bg-violet-100 text-violet-700 rounded-md">${item.ch}강-${item.ex}</span>
+                </div>
+                <p class="text-slate-600 font-medium mb-3">${item.ko}</p>
+                <div class="bg-red-100 text-red-700 p-2.5 rounded-xl text-sm flex gap-2 font-bold items-center">
+                    <i class="fa-solid fa-xmark opacity-70"></i>
+                    <span class="whitespace-nowrap opacity-70">나의 선택:</span> 
+                    <span>${item.userAnswer}</span>
+                </div>
+            </div>
+        `).join('');
+
+        wrongHTML = `
+        <div class="bg-white rounded-3xl shadow-sm p-5 mb-8 border border-red-200 mt-6 text-left relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1.5 h-full bg-red-400"></div>
+            <h3 class="text-lg font-bold text-red-600 mb-5 flex items-center gap-2 pl-2">
+                <i class="fa-solid fa-triangle-exclamation"></i> 오답 노트
+            </h3>
+            <div>
+                ${listHTML}
+            </div>
+        </div>`;
+    }
+
+    return `
+    <div class="flex-1 overflow-y-auto p-5 text-center bg-slate-50 custom-scrollbar h-full w-full">
+        <div class="py-10 bg-white rounded-3xl shadow-sm border border-slate-200 mt-2 px-4">
+            <div class="inline-flex items-center justify-center w-28 h-28 rounded-full bg-violet-50 text-violet-600 mb-6 shadow-inner border-4 border-violet-100 relative">
+                <i class="fa-solid fa-ranking-star absolute -top-2 -right-2 text-3xl text-yellow-400 drop-shadow-md"></i>
+                <span class="text-4xl font-black">${accuracy}<span class="text-xl text-violet-400 ml-1">%</span></span>
+            </div>
+            <h2 class="text-2xl font-black text-slate-800 mb-2">수고하셨습니다!</h2>
+            <p class="text-slate-500 font-medium mb-8">
+                총 ${state.quizList.length}문제 중 <strong class="text-violet-600 text-xl mx-1">${correctQuestions.length}</strong>문제를 맞혔습니다.
+            </p>
+
+            <div class="flex flex-col gap-3">
+                <button onclick="startQuiz()" class="w-full bg-white border-2 border-violet-500 text-violet-600 font-extrabold py-3.5 px-4 rounded-xl hover:bg-violet-50 transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-rotate-right"></i> 다시 풀기
+                </button>
+                <button onclick="goToHome()" class="w-full bg-violet-600 text-white font-extrabold py-3.5 px-4 rounded-xl hover:bg-violet-700 shadow-md shadow-violet-600/20 transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-house"></i> 설정으로 이동
+                </button>
+            </div>
+        </div>
+        ${wrongHTML}
+    </div>
+    `;
+}
+
+// --- 6. 초기화 및 렌더링 ---
+function render() {
+    const app = document.getElementById('app');
+    if (state.view === 'home') app.innerHTML = getHomeHTML();
+    else if (state.view === 'quiz') app.innerHTML = getQuizHTML();
+    else if (state.view === 'result') app.innerHTML = getResultHTML();
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    // 모든 단어를 기본 선택 범위로 초기화
+    let initialEx = [];
+    allChapters.forEach(ch => {
+        structure[ch].forEach(ex => initialEx.push(`${ch}-${ex}`));
+    });
+    state.selectedExercises = initialEx;
+    
+    loadSavedSession();
+    render();
+});
+</script>
+
+</body>
+</html>
